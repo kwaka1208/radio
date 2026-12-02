@@ -2,7 +2,7 @@ import { defineStarpodConfig } from 'src/utils/config';
 
 export default defineStarpodConfig({
   // TODO: 番組名・カバー画像・紹介文はご自身の内容に書き換えてください
-  title: 'crossradio',
+  title: 'crossradio - ITとかAIとか学びとか、その時々に関心のあることを徒然なるままに',
   // サイト表示用（OGP画像・ヘッダーアートワーク・一覧サムネイルのフォールバック）
   image: '/images/radio.png',
   // ポッドキャスト配信用のカバーアート（RSSの itunes:image と channel image）。
@@ -10,7 +10,7 @@ export default defineStarpodConfig({
   itunesImage: '/images/radio-3000.png',
   // 配信形式: 各回独立なら 'episodic'、連続ものなら 'serial'。
   type: 'episodic',
-  blurb: 'ITとかAIとか学びについて徒然なるままに話します',
+  blurb: 'わかさんの自由気ままな番組です',
   description:
     'ITとかAIとか学びとか、若林の関心のあること、話したいことを徒然なるままに話します',
   // 番組の連絡先メール。RSSの itunes:owner / managingEditor に出力される。
