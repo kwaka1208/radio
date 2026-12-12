@@ -1,7 +1,7 @@
 import { defineStarpodConfig } from 'src/utils/config';
 
 export default defineStarpodConfig({
-  title: 'one more voice - ITとかAIとか学びとか、その時々に関心のあることを徒然なるままに',
+  title: 'one more voice - その時々に関心のあることを徒然なるままに',
   // サイト表示用（OGP画像・ヘッダーアートワーク・一覧サムネイルのフォールバック）
   image: '/images/radio.png',
   // ポッドキャスト配信用のカバーアート（RSSの itunes:image と channel image）。
