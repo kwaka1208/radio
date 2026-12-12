@@ -1,4 +1,4 @@
-# crossradio
+# one more voice
 
 [`radio.crssrds.jp`](https://radio.crssrds.jp) で公開しているポッドキャスト
 サイトです。エピソードは1回につき1つのMarkdownファイルとしてローカルで管理し、

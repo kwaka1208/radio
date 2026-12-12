@@ -1,8 +1,7 @@
 import { defineStarpodConfig } from 'src/utils/config';
 
 export default defineStarpodConfig({
-  // TODO: 番組名・カバー画像・紹介文はご自身の内容に書き換えてください
-  title: 'crossradio - ITとかAIとか学びとか、その時々に関心のあることを徒然なるままに',
+  title: 'one more voice - ITとかAIとか学びとか、その時々に関心のあることを徒然なるままに',
   // サイト表示用（OGP画像・ヘッダーアートワーク・一覧サムネイルのフォールバック）
   image: '/images/radio.png',
   // ポッドキャスト配信用のカバーアート（RSSの itunes:image と channel image）。
@@ -12,7 +11,7 @@ export default defineStarpodConfig({
   type: 'episodic',
   blurb: 'わかさんの自由気ままな番組です',
   description:
-    'ITとかAIとか学びとか、若林の関心のあること、話したいことを徒然なるままに話します',
+    'blog「one more think」の音声版です。ITとかAIとか学びとか、若林の関心のあること、話したいことを徒然なるままに話します',
   // 番組の連絡先メール。RSSの itunes:owner / managingEditor に出力される。
   // Amazon Music 等が所有者確認に使用する。※フィードで一般公開される。
   email: 'hello@crssrds.jp',
