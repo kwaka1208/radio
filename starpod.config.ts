@@ -33,7 +33,7 @@ export default defineStarpodConfig({
     apple:
       'https://podcasts.apple.com/us/podcast/crossradio/id6797005458',
     appleIdNumber: '6797005458',
-    amazon: 'https://podcasters.amazon.com/podcasts/7516ae41-433e-4049-b082-ec701b44f284',
+    amazon: 'https://music.amazon.co.jp/podcasts/7516ae41-433e-4049-b082-ec701b44f284/one-more-voice--?ref=dm_sh_PehLi2pHIyUn3aNKPA01Cgvlj',
     // overcast: 'https://overcast.fm/itunes1552776603',
     // pocketCasts: 'https://pca.st/bezzctzj',
     spotify: 'https://open.spotify.com/show/033ZEW5vFEKgEGyv6zRwuK',
