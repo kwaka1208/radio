@@ -58,9 +58,9 @@ corepack pnpm install
 
 ### 3. 画像を差し替える
 
-- `public/images/radio.png` — サイト表示用のカバー画像（OGP・ヘッダー・一覧
+- `public/images/one-more-voice.png` — サイト表示用のカバー画像（OGP・ヘッダー・一覧
   サムネイルのフォールバック）
-- `public/images/radio-3000.png` — ポッドキャスト配信用のカバーアート
+- `public/images/one-more-voice-3000.png` — ポッドキャスト配信用のカバーアート
   （RSS の `itunes:image`）。大きめの正方形画像（1400〜3000px）を用意します。
 - `src/images/people/` — ホストの顔写真。`starpod.config.ts` の `hosts[].img`
   でファイル名を指定します。

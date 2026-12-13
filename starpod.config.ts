@@ -3,10 +3,10 @@ import { defineStarpodConfig } from 'src/utils/config';
 export default defineStarpodConfig({
   title: 'one more voice - その時々に関心のあることを徒然なるままに',
   // サイト表示用（OGP画像・ヘッダーアートワーク・一覧サムネイルのフォールバック）
-  image: '/images/radio.png',
+  image: '/images/one-more-voice.png',
   // ポッドキャスト配信用のカバーアート（RSSの itunes:image と channel image）。
   // 未指定なら image を使う。ディレクトリ表示用に大きめの正方形画像を指定する。
-  itunesImage: '/images/radio-3000.png',
+  itunesImage: '/images/one-more-voice-3000.png',
   // 配信形式: 各回独立なら 'episodic'、連続ものなら 'serial'。
   type: 'episodic',
   blurb: 'わかさんの自由気ままな番組です',
@@ -37,7 +37,7 @@ export default defineStarpodConfig({
     // overcast: 'https://overcast.fm/itunes1552776603',
     // pocketCasts: 'https://pca.st/bezzctzj',
     spotify: 'https://open.spotify.com/show/033ZEW5vFEKgEGyv6zRwuK',
-    youtube: 'https://youtube.com/playlist?list=PLDA-dmT_vLPU&si=x2GCK4QuBtmeYJJC'
+    youtube: 'https://www.youtube.com/playlist?list=PLBjxMIuixSis'
   },
   rssFeed: 'https://radio.crssrds.jp/rss.xml'
 });
