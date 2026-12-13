@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { unified } from '@astrojs/markdown-remark';
 
+import rehypeExternalLinks from './src/lib/rehype-external-links.mjs';
 import rehypeTranscriptTimestamps from './src/lib/rehype-transcript-timestamps.mjs';
 
 // `astro dev` serves from localhost, so use a localhost `site` there and the
@@ -19,8 +20,11 @@ export default defineConfig({
     inlineStylesheets: 'always'
   },
   markdown: {
-    // Makes bracketed timestamps in markdown transcripts clickable for seeking.
-    processor: unified({ rehypePlugins: [rehypeTranscriptTimestamps] })
+    // Makes bracketed timestamps in markdown transcripts clickable for seeking,
+    // and opens external links in a new tab.
+    processor: unified({
+      rehypePlugins: [rehypeTranscriptTimestamps, rehypeExternalLinks]
+    })
   },
   experimental: {
     clientPrerender: true

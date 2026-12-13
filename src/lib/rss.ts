@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content';
 import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 
 import starpodConfig from '../../starpod.config';
+import rehypeExternalLinks from './rehype-external-links.mjs';
 
 export interface Show {
   title: string;
@@ -69,7 +70,11 @@ let markdownProcessorPromise: ReturnType<
 > | null = null;
 
 function getMarkdownProcessor() {
-  markdownProcessorPromise ??= createMarkdownProcessor();
+  // Show notes don't go through astro.config.mjs's markdown processor, so the
+  // external-link plugin is registered here as well.
+  markdownProcessorPromise ??= createMarkdownProcessor({
+    rehypePlugins: [rehypeExternalLinks]
+  });
   return markdownProcessorPromise;
 }
 
